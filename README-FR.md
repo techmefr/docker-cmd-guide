@@ -98,11 +98,15 @@
 
 | Commande | Description |
 | --- | --- |
-| `docker-compose up -d` | Lancer les services en arrière-plan. |
-| `docker-compose down` | Arrêter et supprimer les ressources. |
-| `docker-compose ps` | État des services. |
-| `docker-compose logs -f` | Suivre les logs en temps réel. |
-| `docker-compose build` | Reconstruire les images. |
+| `docker compose up -d` | Lancer les services en arrière-plan. |
+| `docker compose down` | Arrêter et supprimer les ressources. |
+| `docker compose ps` | État des services. |
+| `docker compose logs -f` | Suivre les logs en temps réel. |
+| `docker compose build` | Reconstruire les images. |
+| `docker compose pull` | Télécharger les dernières images des services. |
+| `docker compose exec <service> sh` | Ouvrir un shell dans un service en cours d'exécution. |
+
+> Compose V2 est un plugin de la CLI Docker : utilisez `docker compose`. L'ancien binaire `docker-compose` (V1) n'est plus maintenu.
 
 ---
 
@@ -133,3 +137,5 @@
 
 * `docker system df` : Utilisation de l'espace disque.
 * `docker system prune -a` : **Nettoyage complet** (supprime tout ce qui est inutilisé).
+* `docker volume prune` : Supprimer les volumes anonymes inutilisés (ajouter `-a` pour les volumes nommés).
+* `docker builder prune` : Supprimer le cache de build.

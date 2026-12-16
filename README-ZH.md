@@ -105,11 +105,15 @@
 
 | 命令 | 描述 |
 | --- | --- |
-| `docker-compose up -d` | 在后台启动服务。 |
-| `docker-compose down` | 停止并移除资源（容器、网络）。 |
-| `docker-compose ps` | 列出服务状态。 |
-| `docker-compose logs -f` | 跟踪所有服务日志。 |
-| `docker-compose build --no-cache` | 从头重新构建镜像。 |
+| `docker compose up -d` | 在后台启动服务。 |
+| `docker compose down` | 停止并移除资源（容器、网络）。 |
+| `docker compose ps` | 列出服务状态。 |
+| `docker compose logs -f` | 跟踪所有服务日志。 |
+| `docker compose build --no-cache` | 从头重新构建镜像。 |
+| `docker compose pull` | 下载服务的最新镜像。 |
+| `docker compose exec <service> sh` | 在运行中的服务内打开 shell。 |
+
+> Compose V2 是 Docker CLI 的插件：请使用 `docker compose`。独立的 `docker-compose`（V1）已停止维护。
 
 ---
 
@@ -143,3 +147,5 @@
 * `docker system prune` ：移除未使用的数据（已停止的容器、未使用的网络）。
 * `docker system prune -a` ：**深度清理**（移除所有未使用的镜像和数据）。
 * `docker image prune` ：仅移除悬空镜像（无标签）。
+* `docker volume prune` ：移除未使用的匿名卷（加 `-a` 可移除命名卷）。
+* `docker builder prune` ：移除构建缓存。
